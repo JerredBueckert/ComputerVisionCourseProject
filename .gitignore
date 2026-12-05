@@ -1,0 +1,8 @@
+colour/
+CVATBackups/
+grayscale/
+motionmasks/
+dataset/
+runs/
+*.pt
+dataset.zip
