@@ -3,6 +3,8 @@ CVATBackups/
 grayscale/
 motionmasks/
 dataset/
-runs/
 *.pt
+figures/
+*.png
+*.jpg
 dataset.zip
